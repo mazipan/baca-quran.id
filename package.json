@@ -24,13 +24,13 @@
 		"dayjs": "1.11.23",
 		"firebase": "13.3.0",
 		"kfgqpc-uthmanic-script-hafs-regular": "1.0.0",
-		"svelte": "5.57.3"
+		"svelte": "5.59.1"
 	},
 	"devDependencies": {
 		"@eslint/js": "10.0.1",
 		"@sveltejs/adapter-auto": "8.0.1",
 		"@sveltejs/adapter-static": "4.0.1",
-		"@sveltejs/kit": "3.2.0",
+		"@sveltejs/kit": "3.4.0",
 		"@sveltejs/vite-plugin-svelte": "7.3.1",
 		"@tailwindcss/postcss": "4.3.5",
 		"@typescript-eslint/eslint-plugin": "8.72.1",
@@ -51,7 +51,7 @@
 		"schema-dts": "2.1.0",
 		"sitemaps": "2.0.6",
 		"svelte-check": "4.7.8",
-		"svelte-eslint-parser": "1.10.1",
+		"svelte-eslint-parser": "1.11.0",
 		"tailwindcss": "4.3.5",
 		"tslib": "2.9.1",
 		"typescript": "6.0.3",
