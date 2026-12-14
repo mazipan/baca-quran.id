@@ -17,7 +17,7 @@
 		"preview": "vite preview"
 	},
 	"dependencies": {
-		"@fontsource/amiri": "5.3.0",
+		"@fontsource/amiri": "5.3.1",
 		"@fontsource/amiri-quran": "5.3.1",
 		"@fontsource/noto-naskh-arabic": "5.3.1",
 		"@tailwindcss/vite": "4.3.5",
