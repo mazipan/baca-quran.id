@@ -19,7 +19,7 @@
 	"dependencies": {
 		"@fontsource/amiri": "5.3.0",
 		"@fontsource/amiri-quran": "5.3.1",
-		"@fontsource/noto-naskh-arabic": "5.3.0",
+		"@fontsource/noto-naskh-arabic": "5.3.1",
 		"@tailwindcss/vite": "4.3.5",
 		"dayjs": "1.11.23",
 		"firebase": "13.4.0",
