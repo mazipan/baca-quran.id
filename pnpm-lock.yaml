@@ -171,8 +171,8 @@ importers:
   .:
     dependencies:
       '@fontsource/amiri':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@fontsource/amiri-quran':
         specifier: 5.3.1
         version: 5.3.1
@@ -591,8 +591,8 @@ packages:
   '@fontsource/amiri-quran@5.3.1':
     resolution: {integrity: sha512-BxhTsQ1wxULIwkAxC4wNXV3jTrn5nCaB7NSKEDC/LE+YuSGlXtlqPRRgpfNPx0Vfc2rWQFeyXZayzJUR/pX06A==}
 
-  '@fontsource/amiri@5.3.0':
-    resolution: {integrity: sha512-i4SWJnVIphj8556EdVzNrEG/Qu82k6JXjXTtSUIohx3tHmo2GHw1Kv60TWo+xjk7Yf1Etb2Gskh0lUFclTKyUw==}
+  '@fontsource/amiri@5.3.1':
+    resolution: {integrity: sha512-WJyNWpCMseN5D6Mazjw+4uomW6pf5dceZ4s+O8Rgpx1a1wrUxphOltmY9PYvuQWULWPKu5bswfmcX+vD5uRKVQ==}
 
   '@fontsource/noto-naskh-arabic@5.3.1':
     resolution: {integrity: sha512-1EDpVBD2S+vjh4UdIJl4rzV6365vvSxhmawTvRAiDWTyQMQtbA4FlDJDe8v+j1Ai24rbjyhmh0baESnrSYBrJA==}
@@ -2466,7 +2466,7 @@ snapshots:
 
   '@fontsource/amiri-quran@5.3.1': {}
 
-  '@fontsource/amiri@5.3.0': {}
+  '@fontsource/amiri@5.3.1': {}
 
   '@fontsource/noto-naskh-arabic@5.3.1': {}
 
