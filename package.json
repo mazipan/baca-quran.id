@@ -22,7 +22,7 @@
 		"@fontsource/noto-naskh-arabic": "5.3.1",
 		"@tailwindcss/vite": "4.3.5",
 		"dayjs": "1.11.23",
-		"firebase": "13.4.0",
+		"firebase": "13.5.0",
 		"kfgqpc-uthmanic-script-hafs-regular": "1.0.0",
 		"svelte": "5.61.0"
 	},
