@@ -1,12 +1,9 @@
 export const makeThreeDigit = (numberText: string) => {
 	const numParam = parseInt(numberText, 10);
-	if (numParam < 10) {
-		return `00${numberText}`;
+	if (Number.isNaN(numParam)) {
+		return `${numberText}`;
 	}
-	if (numParam < 100) {
-		return `0${numberText}`;
-	}
-	return `${numberText}`;
+	return String(numParam).padStart(3, '0');
 };
 
 export type ReciterKey = '1' | '2' | '3' | '4' | '5' | '6' | '7' | '8' | '9';
@@ -99,7 +96,7 @@ export const RECITER_ARRAY = [
 export const getAudioFromEveryAyah = (reciterId: string, surahId: string, verseId: string) => {
 	const surahThreeDigit = makeThreeDigit(surahId);
 	const verseThreeDigit = makeThreeDigit(verseId);
-	const BASE_URL = 'https://everyayah.com/data/';
+	const BASE_URL = 'https://everyayah.com/data';
 	// eslint-disable-next-line @typescript-eslint/ban-ts-comment
 	// @ts-ignore
 	const reciter = RECITER_MAP[reciterId] || RECITER_MAP[1];
