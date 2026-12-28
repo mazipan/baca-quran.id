@@ -186,8 +186,8 @@ importers:
         specifier: 1.11.23
         version: 1.11.23
       firebase:
-        specifier: 13.5.0
-        version: 13.5.0
+        specifier: 13.5.1
+        version: 13.5.1
       kfgqpc-uthmanic-script-hafs-regular:
         specifier: 1.0.0
         version: 1.0.0
@@ -385,8 +385,8 @@ packages:
     resolution: {integrity: sha512-S2FpkaySmG+sUTJ93c8GwySfUOKSLaHJVuQokWHoZmH3qrQQKvWk3A3lYfKu7ytpBbsppNB/+WbJDzOvaoGKlA==}
     engines: {node: '>=24.12.0'}
 
-  '@firebase/auth-compat@0.6.17':
-    resolution: {integrity: sha512-0fxZi+smUYFdjPwl4dX0x7HfASMhClYJGZ6H3lzArmtGk0eUCUDJJDMAI8UREd+5rbXPX1bdOW6bKm+/CdLYGA==}
+  '@firebase/auth-compat@0.6.18':
+    resolution: {integrity: sha512-kXdcLhV6eIWfSlqtN9TnaBpJjlCVdrXIo9zqwcvO0CBm95c8JFvKvIrQsqQNCdV5oJ2Rs9zSgp4aoZ/M5js7dA==}
     engines: {node: '>=24.12.0'}
     peerDependencies:
       '@firebase/app': 0.x
@@ -401,8 +401,8 @@ packages:
       '@firebase/app-types': 0.x
       '@firebase/util': 1.x
 
-  '@firebase/auth@1.13.12':
-    resolution: {integrity: sha512-2s7LplM5LShicsE1F1YanJoZnFO5uAtFeIdbKOl16RdCOS1QQFmSUKVtY1m5y9eKhxiLY/YKAZ7BJJg0VLEYsQ==}
+  '@firebase/auth@1.13.13':
+    resolution: {integrity: sha512-KVNtiRybyOrNoIaYAvp68brQd3JXx2mjxm8ujXmkSF0jJdrGuEe06ftaXxo1/hmRGFzWn6+rwzW3GA4fdqpyvA==}
     engines: {node: '>=24.12.0'}
     peerDependencies:
       '@firebase/app': 0.x
@@ -446,8 +446,8 @@ packages:
     peerDependencies:
       '@firebase/app': 0.x
 
-  '@firebase/database-compat@2.1.9':
-    resolution: {integrity: sha512-BMLyRFVS0lqMEQm4fvH5sPzD7QvmrRfp/QoK0+V6mw75HG5JXA4PMpTmeOn0V2TKFiv1nVNU5IO6MJPU86Ph+A==}
+  '@firebase/database-compat@2.1.10':
+    resolution: {integrity: sha512-476n1EijdCWGWeOCL6ST8zc/QWStrvdQfe22/0Gj4wp0yZuF+V145H312GSKis70DmrYfX81palekBxRGRTNpQ==}
     engines: {node: '>=24.12.0'}
     peerDependencies:
       '@firebase/app': 0.x
@@ -461,8 +461,8 @@ packages:
   '@firebase/database-types@1.0.23':
     resolution: {integrity: sha512-+nSXjrjM7nGvixjfv6nlXDd2El0UC1HVb86TO3rOzVGk/BV/qyfsrBKLZlMfa0q/W1/RIGK0VDStcf/jZ7XpRg==}
 
-  '@firebase/database@1.1.7':
-    resolution: {integrity: sha512-5NDqCxRUxh39hsL90+vqI3vJJWQtV/jrkoulaKybvuh9Hc91RMMUyZ1EWaHH6oSGOSoXTj4BK3AzbiRevheTeA==}
+  '@firebase/database@1.1.8':
+    resolution: {integrity: sha512-6MEWk+UNPiF0yVdC4dIfX3Hrr3zc6KXUBzAFED6sZMPD6NsmJfs/+fishQoJ6Uc6CGqVSgrl2rm/kVfx12jthg==}
     engines: {node: '>=24.12.0'}
 
   '@firebase/firestore-compat@0.4.19':
@@ -1373,8 +1373,8 @@ packages:
     resolution: {integrity: sha512-78/PXT1wlLLDgTzDs7sjq9hzz0vXD+zn+7wypEe4fXQxCmdmqfGsEPQxmiCSQI3ajFV91bVSsvNtrJRiW6nGng==}
     engines: {node: '>=10'}
 
-  firebase@13.5.0:
-    resolution: {integrity: sha512-9UzXCKt0Gei0zrrU5C0jGx8huEfgtcjGmKezd+a43QgPe0/E3IK4G5r8Pl76CbaurPuPFLV8N1xVK/IX+mPfkg==}
+  firebase@13.5.1:
+    resolution: {integrity: sha512-xNH0fYknwGxctmTjY34Zvfhwzup9NqCCZH7G93eGeBmsQ9SRdEtYQ0RtqVzYy+IbCftVbwoREsfnc2Ko3qLRFg==}
 
   flat-cache@6.1.23:
     resolution: {integrity: sha512-f++BY9pTk+983xK1FLzlLpmM0i0z+jHmx3QESGkURMXujQZz1k5wzwX6hjnQ8goaD0B+sYnDK1yZ6MTyZfUaqA==}
@@ -2173,11 +2173,11 @@ snapshots:
       idb: 7.1.1
       tslib: 2.9.1
 
-  '@firebase/auth-compat@0.6.17(@firebase/app-compat@0.5.24)(@firebase/app-types@0.9.6)(@firebase/app@0.16.8)':
+  '@firebase/auth-compat@0.6.18(@firebase/app-compat@0.5.24)(@firebase/app-types@0.9.6)(@firebase/app@0.16.8)':
     dependencies:
       '@firebase/app': 0.16.8
       '@firebase/app-compat': 0.5.24
-      '@firebase/auth': 1.13.12(@firebase/app@0.16.8)
+      '@firebase/auth': 1.13.13(@firebase/app@0.16.8)
       '@firebase/auth-types': 0.13.2(@firebase/app-types@0.9.6)(@firebase/util@1.15.4)
       '@firebase/component': 0.7.6
       '@firebase/util': 1.15.4
@@ -2193,7 +2193,7 @@ snapshots:
       '@firebase/app-types': 0.9.6
       '@firebase/util': 1.15.4
 
-  '@firebase/auth@1.13.12(@firebase/app@0.16.8)':
+  '@firebase/auth@1.13.13(@firebase/app@0.16.8)':
     dependencies:
       '@firebase/app': 0.16.8
       '@firebase/component': 0.7.6
@@ -2240,10 +2240,10 @@ snapshots:
       '@firebase/util': 1.15.4
       tslib: 2.9.1
 
-  '@firebase/database-compat@2.1.9(@firebase/app-compat@0.5.24)(@firebase/app@0.16.8)':
+  '@firebase/database-compat@2.1.10(@firebase/app-compat@0.5.24)(@firebase/app@0.16.8)':
     dependencies:
       '@firebase/component': 0.7.6
-      '@firebase/database': 1.1.7
+      '@firebase/database': 1.1.8
       '@firebase/database-types': 1.0.23
       '@firebase/logger': 0.5.2
       '@firebase/util': 1.15.4
@@ -2257,7 +2257,7 @@ snapshots:
       '@firebase/app-types': 0.9.6
       '@firebase/util': 1.15.4
 
-  '@firebase/database@1.1.7':
+  '@firebase/database@1.1.8':
     dependencies:
       '@firebase/app-check-interop-types': 0.3.6
       '@firebase/auth-interop-types': 0.2.6
@@ -3190,7 +3190,7 @@ snapshots:
       locate-path: 6.0.0
       path-exists: 4.0.0
 
-  firebase@13.5.0:
+  firebase@13.5.1:
     dependencies:
       '@firebase/ai': 3.2.0(@firebase/app-types@0.9.6)(@firebase/app@0.16.8)
       '@firebase/analytics': 0.10.27(@firebase/app@0.16.8)
@@ -3200,12 +3200,12 @@ snapshots:
       '@firebase/app-check-compat': 0.5.0(@firebase/app-compat@0.5.24)(@firebase/app@0.16.8)
       '@firebase/app-compat': 0.5.24
       '@firebase/app-types': 0.9.6
-      '@firebase/auth': 1.13.12(@firebase/app@0.16.8)
-      '@firebase/auth-compat': 0.6.17(@firebase/app-compat@0.5.24)(@firebase/app-types@0.9.6)(@firebase/app@0.16.8)
+      '@firebase/auth': 1.13.13(@firebase/app@0.16.8)
+      '@firebase/auth-compat': 0.6.18(@firebase/app-compat@0.5.24)(@firebase/app-types@0.9.6)(@firebase/app@0.16.8)
       '@firebase/crashlytics': 0.2.1(@firebase/app-types@0.9.6)(@firebase/app@0.16.8)
       '@firebase/data-connect': 0.7.5(@firebase/app@0.16.8)
-      '@firebase/database': 1.1.7
-      '@firebase/database-compat': 2.1.9(@firebase/app-compat@0.5.24)(@firebase/app@0.16.8)
+      '@firebase/database': 1.1.8
+      '@firebase/database-compat': 2.1.10(@firebase/app-compat@0.5.24)(@firebase/app@0.16.8)
       '@firebase/firestore': 4.21.0(@firebase/app@0.16.8)
       '@firebase/firestore-compat': 0.4.19(@firebase/app-compat@0.5.24)(@firebase/app-types@0.9.6)(@firebase/app@0.16.8)
       '@firebase/functions': 0.15.0(@firebase/app@0.16.8)
